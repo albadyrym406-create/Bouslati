@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>تسجيل الدخول - مدرسة صحار للبنين</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- ملفات CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+  <div class="right-img"></div>
+
+  <div class="left-content">
+
+    <div class="title-row">
+      <img src="logo.png" alt="شعار المدرسة">
+      <div class="school-title">مدرسة صحار للبنين</div>
+      <img src="in.png" alt="شعار اليونسكو">
+    </div>
+
+    <p class="welcome">مرحبًا بكم في منصة التوجيه والاختبارات والدعم الأكاديمي</p>
+
+    <form id="loginForm">
+      <label>البريد الإلكتروني</label>
+      <div class="field">
+        <input id="email" type="email" placeholder="example@gmail.com">
+      </div>
+
+      <label>كلمة المرور</label>
+      <div class="field">
+        <input id="password" type="password" placeholder="********">
+      </div>
+
+      <button type="submit">تسجيل الدخول</button>
+
+      <div id="errBox" class="error">بيانات الدخول غير صحيحة</div>
+    </form>
+
+  </div>
+
+</div>
+
+<!-- ملفات JavaScript -->
+<script src="js/login.js"></script>
+
+</body>
+</html>

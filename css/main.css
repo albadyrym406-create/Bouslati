@@ -1,0 +1,237 @@
+/* ================== المتغيرات الأساسية ================== */
+:root {
+  --brand-dark: #154734;
+  --brand: #2f7a4f;
+  --brand-light: #cde8da;
+  --ink: #333;
+  --muted: #5e6b75;
+  --bg: #f4f6f5;
+  --card: #fff;
+  --border: #e2e8e5;
+  --ring: #d6e6e1;
+  --logout: #f37a7a;
+  --logout-hover: #ca4444;
+  --container: 1200px;
+  --radius: 16px;
+  --shadow: 0 8px 26px rgba(21, 71, 52, 0.10);
+  --shadow-nav: 0 2px 12px rgba(2, 6, 23, 0.06);
+}
+
+/* ================== إعدادات عامة ================== */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Cairo', system-ui, Segoe UI, Arial, sans-serif;
+  color: var(--ink);
+  background: radial-gradient(900px 600px at 110% -10%, #eef3f1, transparent 60%),
+              linear-gradient(180deg, #f7faf9, var(--bg));
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================== Header ================== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #ffffffe6;
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-nav);
+}
+
+.nav {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 16px;
+  align-items: center;
+}
+
+/* ================== زر القائمة للموبايل ================== */
+.menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #f6fbf9;
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.menu-toggle svg {
+  width: 22px;
+  height: 22px;
+  color: #1f3a37;
+}
+
+/* ================== الشعارات ================== */
+.brand-logos {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  box-shadow: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.brand-logos img {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  border: none;
+  background: none;
+}
+
+.left-logo {
+  justify-self: start;
+}
+
+.right-logo {
+  justify-self: end;
+}
+
+/* ================== الروابط ================== */
+.links.desktop {
+  justify-self: center;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.links a {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  color: #1f3a37;
+  border: 1px solid transparent;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  border-color: var(--ring);
+  background: #f3f8f6;
+}
+
+.links a.current {
+  border-color: var(--brand-light);
+  background: var(--brand-light);
+  color: var(--brand-dark);
+}
+
+.links a.logout {
+  background: var(--logout);
+  color: #fff;
+  margin-right: 8px;
+}
+
+.links a.logout:hover {
+  background: var(--logout-hover);
+}
+
+/* ================== قائمة الموبايل ================== */
+.links.mobile {
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 20px;
+  background: #fff;
+  border-top: 1px solid var(--border);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.links.mobile a {
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--border);
+  background: #f9fefb;
+  transition: 0.3s;
+}
+
+.links.mobile a:hover {
+  background: #edf7f1;
+  border-color: var(--ring);
+}
+
+.links.mobile a.logout {
+  background: var(--logout);
+  color: #fff;
+  border: none;
+}
+
+.links.mobile a.logout:hover {
+  background: var(--logout-hover);
+}
+
+.links.mobile.open {
+  display: flex;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================== MAIN ================== */
+main {
+  flex: 1;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 28px 16px;
+}
+
+/* ================== Footer ================== */
+footer {
+  background: #fff;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 14px;
+  font-size: 13px;
+  color: #6a757d;
+}
+
+/* ================== استجابة الموبايل ================== */
+@media (max-width: 950px) {
+  .links.desktop {
+    display: none;
+  }
+  
+  .menu-toggle {
+    display: flex;
+  }
+  
+  .nav {
+    grid-template-columns: 44px 1fr 44px;
+  }
+  
+  .brand-logos img {
+    height: 46px;
+  }
+}

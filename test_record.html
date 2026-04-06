@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>نتيجة اختبار السمات والميول</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+
+  <!-- ملفات CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/test_record.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="brand-logos right-logo"><img src="logo.png" alt="شعار المدرسة"></div>
+    <nav class="links desktop">
+      <a href="home.html">الرئيسية</a>
+      <a href="guide.html">الدليل</a>
+      <a href="library.html">المكتبة الرقمية</a>
+      <a href="test.html" class="current">الاختبارات</a>
+      <a href="ask.html">الاستشارة</a>
+      <a href="index.html" class="logout" style="background:#b32a2a;color:#fff;">الخروج</a>
+    </nav>
+    <div class="brand-logos left-logo"><img src="in.png" alt="شعار اليونسكو"></div>
+  </div>
+</header>
+
+<main>
+  <div class="card">
+    <h1>نتيجة اختبار السمات والميول المهنية</h1>
+    <div class="info" id="studentInfo"></div>
+    <div id="tablesContainer"></div>
+
+    <div id="finalTable" style="margin-top:60px;display:flex;justify-content:center;">
+      <table style="width:95%;max-width:1000px;border-collapse:collapse;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.08);font-weight:700;">
+        <thead>
+          <tr style="background:#e8fff1;">
+            <th colspan="8" style="text-align:right;padding:14px;font-size:18px;color:#007d58;">جدول الدرجات</th>
+          </tr>
+          <tr style="background:#fbe2d3;color:#333;">
+            <th style="width:160px;">الرتبة</th>
+            <th>الواقعية (و)</th>
+            <th>الاستكشافية (س)</th>
+            <th>الفنية (ف)</th>
+            <th>الاجتماعية (ا)</th>
+            <th>المغامرة (م)</th>
+            <th>التقليدية (ت)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="background:#fff8f2;">
+            <td style="font-weight:700;color:#555;">الدرجة الخام</td>
+            <td id="bScore">0</td>
+            <td id="wScore">0</td>
+            <td id="sScore">0</td>
+            <td id="fScore">0</td>
+            <td id="aScore">0</td>
+            <td id="mScore">0</td>
+          </tr>
+          <tr style="background:#fff;text-align:center;height:45px;">
+            <td style="font-weight:700;color:#555;">الرتبة المئينية</td>
+            <td id="bPercent"></td>
+            <td id="wPercent"></td>
+            <td id="sPercent"></td>
+            <td id="fPercent"></td>
+            <td id="aPercent"></td>
+            <td id="mPercent"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</main>
+
+<footer>© 2025 جميع الحقوق محفوظة — بوصلتي</footer>
+
+<!-- ملفات JavaScript -->
+<script src="js/security.js"></script>
+<script src="js/navigation.js"></script>
+<script type="module" src="js/supabaseClient.js"></script>
+<script type="module" src="js/test_record.js"></script>
+</body>
+</html>

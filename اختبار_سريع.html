@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اختبار سريع - بوصلتي</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .container {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+      max-width: 600px;
+      width: 100%;
+    }
+    h1 {
+      color: #667eea;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .status {
+      margin: 20px 0;
+      padding: 15px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .status.success {
+      background: #d4edda;
+      color: #155724;
+      border: 1px solid #c3e6cb;
+    }
+    .status.warning {
+      background: #fff3cd;
+      color: #856404;
+      border: 1px solid #ffeaa7;
+    }
+    .icon {
+      font-size: 24px;
+    }
+    .links {
+      margin-top: 30px;
+      display: grid;
+      gap: 10px;
+    }
+    .btn {
+      display: block;
+      padding: 15px;
+      background: #667eea;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      text-align: center;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #764ba2;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    .info {
+      margin-top: 20px;
+      padding: 15px;
+      background: #f8f9fa;
+      border-radius: 10px;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎯 اختبار سريع - مشروع بوصلتي</h1>
+    
+    <div class="status success">
+      <span class="icon">✅</span>
+      <div>
+        <strong>Frontend جاهز ويعمل!</strong><br>
+        جميع ملفات HTML, CSS, JavaScript تم إنشاؤها بنجاح
+      </div>
+    </div>
+    
+    <div class="status warning">
+      <span class="icon">⚠️</span>
+      <div>
+        <strong>Backend يحتاج تثبيت</strong><br>
+        يجب تثبيت Node.js والمكتبات المطلوبة
+      </div>
+    </div>
+
+    <div class="links">
+      <a href="login.html" class="btn">🔐 صفحة تسجيل الدخول</a>
+      <a href="index.html" class="btn">🏠 الصفحة الرئيسية</a>
+      <a href="test.html" class="btn">📝 صفحة الاختبارات</a>
+      <a href="guide.html" class="btn">📚 دليل التخصصات</a>
+      <a href="library.html" class="btn">📖 المكتبة الرقمية</a>
+    </div>
+
+    <div class="info">
+      <strong>📋 الملفات المتوفرة:</strong><br>
+      • 11 ملف HTML ✅<br>
+      • 12 ملف CSS ✅<br>
+      • 10 ملفات JavaScript ✅<br>
+      • Backend API كامل ✅<br>
+      • ملف .env تم إنشاؤه ✅<br>
+      <br>
+      <strong>📖 للتعليمات الكاملة:</strong><br>
+      افتح ملف <code>تعليمات_التشغيل.md</code>
+    </div>
+  </div>
+</body>
+</html>

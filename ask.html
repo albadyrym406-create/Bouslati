@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>الاستشارة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+  
+  <!-- ملفات CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/ask.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <div class="brand-logos">
+        <img src="logo.png" alt="شعار المدرسة">
+      </div>
+      <nav class="links desktop">
+        <a href="home.html">الرئيسية</a>
+        <a href="guide.html">الدليل</a>
+        <a href="library.html">المكتبة الرقمية</a>
+        <a href="test.html">الاختبارات</a>
+        <a href="ask.html" class="current">الاستشارة</a>
+        <a href="index.html" class="logout">الخروج</a>
+      </nav>
+      <div class="brand-logos">
+        <img src="in.png" alt="اليونسكو">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="stepper">
+        <div class="step active" id="st1">اختيار المعلم</div>
+        <div class="step" id="st2">تفاصيل الموعد</div>
+        <div class="step" id="st3">بيانات الطالب</div>
+      </div>
+
+      <form id="bookingForm" novalidate>
+        <div id="step1">
+          <h2>اختر المعلم</h2>
+          <div class="teachers">
+            <div class="option" data-name="نعيم الدبدوب">نعيم الدبدوب</div>
+            <div class="option" data-name="محمد السريحي">محمد السريحي</div>
+            <div class="option" data-name="محمود الدباني">محمود الدباني</div>
+          </div>
+          <div id="errExpert" class="error">اختر أحد المعلمين</div>
+          <div class="actions">
+            <button type="button" class="btn" id="toStep2" disabled>التالي</button>
+          </div>
+        </div>
+
+        <div id="step2" style="display:none">
+          <h2>تفاصيل الموعد</h2>
+          <div class="row">
+            <div>
+              <label>اليوم</label>
+              <select id="day" required>
+                <option value="">اختر اليوم</option>
+                <option>الأحد</option>
+                <option>الاثنين</option>
+                <option>الثلاثاء</option>
+                <option>الأربعاء</option>
+                <option>الخميس</option>
+              </select>
+            </div>
+            <div>
+              <label>الوقت</label>
+              <select id="time" required>
+                <option value="">اختر الوقت</option>
+                <option>الحصة الأولى</option>
+                <option>الحصة الثانية</option>
+                <option>الحصة الثالثة</option>
+                <option>الحصة الرابعة</option>
+                <option>الفسحة</option>
+                <option>الحصة الخامسة</option>
+                <option>الحصة السادسة</option>
+                <option>الحصة السابعة</option>
+                <option>الحصة الثامنة</option>
+              </select>
+            </div>
+          </div>
+          <div id="errType" class="error">أكمل بيانات الموعد</div>
+          <div class="actions">
+            <button type="button" class="btn" id="back1">رجوع</button>
+            <button type="button" class="btn" id="toStep3">التالي</button>
+          </div>
+        </div>
+
+        <div id="step3" style="display:none">
+          <h2>بيانات الطالب</h2>
+          <div class="row">
+            <div>
+              <label>الاسم الكامل</label>
+              <input type="text" id="studentName" placeholder="اسمك الثلاثي" required>
+            </div>
+            <div>
+              <label>الصف الدراسي</label>
+              <select id="grade" required>
+                <option value="">اختر الصف</option>
+                <option>العاشر</option>
+                <option>الحادي عشر</option>
+                <option>الثاني عشر</option>
+              </select>
+            </div>
+          </div>
+          <label>رقم الهاتف</label>
+          <input id="phone" type="tel" placeholder="9xxxxxxx" required pattern="^(\+?968)?9\d{7}$">
+          <div id="errPhone" class="error">اكتب رقمًا صحيحًا</div>
+          <label>ملاحظات</label>
+          <textarea id="details" placeholder="موضوع الاستشارة أو ملاحظاتك"></textarea>
+          <div class="actions">
+            <button type="button" class="btn" id="back2">رجوع</button>
+            <button type="submit" class="btn">إرسال عبر واتساب</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer>© 2025 جميع الحقوق محفوظة — بوصلتي</footer>
+
+  <div id="toast" class="toast">تم تجهيز رسالة واتساب</div>
+
+  <!-- ملفات JavaScript -->
+  <script src="js/ask.js"></script>
+  <script src="js/navigation.js"></script>
+</body>
+</html>

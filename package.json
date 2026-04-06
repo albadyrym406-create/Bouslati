@@ -1,0 +1,22 @@
+{
+  "name": "bouslati-career-guidance",
+  "version": "2.0.0",
+  "description": "نظام إرشاد مهني شامل للطلاب",
+  "main": "backend/server.js",
+  "scripts": {
+    "dev": "cd backend && npm run dev",
+    "start": "cd backend && npm start",
+    "build": "echo 'No build step required'",
+    "vercel-deploy": "vercel --prod"
+  },
+  "keywords": ["career", "guidance", "education", "oman"],
+  "author": "Bouslati Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.101.1"
+  }
+  
+}

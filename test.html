@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>اختبار السمات والميول</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+
+  <!-- ملفات CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/test.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="brand-logos right-logo"><img src="logo.png" alt="شعار المدرسة"></div>
+    <nav class="links desktop">
+      <a href="home.html">الرئيسية</a>
+      <a href="guide.html">الدليل</a>
+      <a href="library.html">المكتبة الرقمية</a>
+      <a href="test.html" class="current">الاختبارات</a>
+      <a href="ask.html">الاستشارة</a>
+      <a href="index.html" class="logout">الخروج</a>
+    </nav>
+    <div class="brand-logos left-logo"><img src="in.png" alt="شعار اليونسكو"></div>
+    <button id="menuToggle" class="menu-btn" aria-label="فتح القائمة"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main>
+  <div class="card" id="intro">
+    <h1>اختبار السمات والميول المهنية</h1>
+    <p class="sub">
+      هذا الاختبار يهدف إلى مساعدتك في التعرف على نوع ميولك الشخصية والمهنية، 
+      من خلال مجموعة من العبارات التي تعكس مواقف وسلوكيات مختلفة.  
+      أجب بصدق وفقًا لما تشعر به فعلاً، فليست هناك إجابات صحيحة أو خاطئة.  
+      النتائج ستساعدك على فهم التخصصات أو المجالات المهنية التي تناسب شخصيتك واهتماماتك بشكل أفضل.  
+    </p>
+    <button class="btn" id="continueBtn">استمرار</button>
+
+    <form class="form-box" id="infoForm">
+      <label for="name">الاسم الكامل</label>
+      <input type="text" id="name" required placeholder="اكتب اسمك هنا">
+
+      <label for="grade">الصف الدراسي</label>
+      <select id="grade" required>
+        <option value="">اختر الصف</option>
+        <option value="10">الصف العاشر</option>
+        <option value="11">الصف الحادي عشر</option>
+        <option value="12">الصف الثاني عشر</option>
+      </select>
+
+      <label for="phone">رقم الهاتف</label>
+      <input type="tel" id="phone" required placeholder="9xxxxxxxx">
+
+      <button class="btn" id="startBtn" type="button">بدء الاختبار</button>
+    </form>
+  </div>
+
+  <div id="questions">
+    <h2 class="group-title">القسم الأول</h2>
+    <div id="qContainer"></div>
+    <button class="btn" id="submitBtn" type="button">إرسال النتيجة</button>
+  </div>
+</main>
+
+<footer>© 2025 جميع الحقوق محفوظة — بوصلتي</footer>
+
+<!-- ملفات JavaScript -->
+<script src="js/navigation.js"></script>
+<script src="js/security.js"></script>
+<script type="module" src="js/supabaseClient.js"></script>
+<script type="module" src="js/test.js"></script>
+</body>
+</html>

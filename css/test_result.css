@@ -1,0 +1,165 @@
+/* ================== صفحة نتائج الاختبارات ================== */
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background: linear-gradient(180deg, #f7faf9, var(--bg));
+  color: var(--ink);
+}
+
+main {
+  max-width: var(--container);
+  margin: 40px auto;
+  padding: 0 20px 60px;
+}
+
+.hero {
+  text-align: center;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 32px 24px;
+  margin-bottom: 26px;
+}
+
+.hero h1 {
+  color: var(--brand-dark);
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.hero p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 26px 18px;
+  text-align: center;
+  transition: 0.25s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card .icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  background: #eaf4ef;
+  margin: 0 auto 12px;
+  color: var(--brand);
+  border: 1px solid var(--ring);
+}
+
+.card h3 {
+  color: var(--brand-dark);
+  font-size: 19px;
+  margin-bottom: 4px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+#studentsView {
+  display: none;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 16px;
+  background: var(--brand-dark);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.back-btn:hover {
+  opacity: 0.9;
+}
+
+.students {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.student {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 16px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.student:hover {
+  transform: translateY(-4px);
+  background: #f9fefb;
+}
+
+.student h4 {
+  color: var(--brand-dark);
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.student p {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 0;
+}
+
+.empty {
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  main {
+    margin: 24px auto 40px;
+    padding: 0 14px;
+  }
+  .hero {
+    padding: 22px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 20px;
+  }
+  .hero p {
+    font-size: 13px;
+  }
+  .card {
+    padding: 20px 14px;
+  }
+}

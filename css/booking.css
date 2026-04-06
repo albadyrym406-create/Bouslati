@@ -1,0 +1,202 @@
+/* ================== صفحة حجوزات الاستشارة ================== */
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background: linear-gradient(180deg, #f7faf9, var(--bg));
+  color: var(--ink);
+}
+
+main {
+  max-width: var(--container);
+  margin: 34px auto 50px;
+  padding: 0 16px;
+}
+
+.hero {
+  text-align: center;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 26px 20px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  color: var(--brand-dark);
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.hero p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* ====== Calendar ====== */
+.calendar-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px 18px 22px;
+  margin-bottom: 22px;
+}
+
+.cal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.cal-header button {
+  border: none;
+  background: #edf7f1;
+  color: var(--brand-dark);
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.cal-header button:hover {
+  background: #d9f0e4;
+}
+
+.cal-title {
+  font-weight: 800;
+  font-size: 16px;
+  color: var(--brand-dark);
+}
+
+.weekdays,
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.weekdays div {
+  text-align: center;
+  font-weight: 700;
+  font-size: 13px;
+  color: #475569;
+}
+
+.day {
+  min-height: 70px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  padding: 6px 6px 8px;
+  font-size: 13px;
+  position: relative;
+  cursor: pointer;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.day.empty {
+  border: none;
+  background: transparent;
+  cursor: default;
+}
+
+.day-number {
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.day.workday {
+  background: #f1faf5;
+}
+
+.day.offday {
+  background: #f9f5f5;
+  color: #9b9b9b;
+}
+
+.day.has-booking {
+  background: #fff7d6;
+  border-color: #facc15;
+}
+
+.day.has-booking .badge {
+  margin-top: auto;
+  align-self: flex-end;
+  font-size: 11px;
+  background: #facc15;
+  color: #78350f;
+  padding: 2px 6px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+/* ====== Day details ====== */
+#dayDetails {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 18px 16px 20px;
+}
+
+#dayTitle {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--brand-dark);
+  margin-bottom: 10px;
+}
+
+.appointments {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.record {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 10px 12px;
+}
+
+.record h4 {
+  margin-bottom: 4px;
+  font-size: 15px;
+  color: var(--brand-dark);
+}
+
+.record p {
+  margin: 2px 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  main {
+    margin: 24px auto 40px;
+  }
+  .calendar-card {
+    padding: 16px 12px;
+  }
+  .day {
+    min-height: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .weekdays div {
+    font-size: 11px;
+  }
+  .day {
+    font-size: 12px;
+  }
+  .hero h1 {
+    font-size: 20px;
+  }
+}

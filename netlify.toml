@@ -1,0 +1,34 @@
+[build]
+command = ""
+publish = "."
+
+[dev]
+framework = "custom"
+command = "npm start"
+port = 3000
+
+[[redirects]]
+from = "/api/*"
+to = "/.netlify/functions/server/:splat"
+status = 200
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
+
+[functions]
+directory = "netlify/functions"
+node_bundler = "esbuild"
+
+[env]
+  [env.production]
+    JWT_SECRET = "bouslati-secret-key-2025-change-in-production"
+    NODE_ENV = "production"
+    SUPABASE_URL = "https://sjsgldmsdtgqelbwvsgl.supabase.co"
+    SUPABASE_ANON_KEY = "sb_publishable_aa5lDh2273Y7slV0ROXzkA_O0xzgbxn"
+    SUPABASE_SERVICE_ROLE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNqc2dsZG1zZHRncWVsYnd2c2dsIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3NTQ0NzA5MiwiZXhwIjoyMDkxMDIzMDkyfQ.gvi935G13tgVMHYRgBisK9Y9wHt5nmEYa_ad687MWTk"
+
+[context.deploy-preview]
+  [context.deploy-preview.env]
+    NODE_ENV = "staging"

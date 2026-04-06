@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>البوابة الرئيسية</title>
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+  
+  <!-- ملفات CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <!-- ================== HEADER ================== -->
+  <header>
+    <div class="nav">
+      <!-- شعار المدرسة يمين -->
+      <div class="brand-logos right-logo">
+        <img src="logo.png" alt="شعار المدرسة">
+      </div>
+
+      <!-- الروابط -->
+      <nav class="links desktop" aria-label="روابط">
+        <a href="home.html" class="current">الرئيسية</a>
+        <a href="test.html">الاختبارات</a>
+        <a href="guide.html">الدليل</a>
+        <a href="ask.html">الاستشارة</a>
+        <a href="library.html">المكتبة الرقمية</a>
+        <a href="index.html" class="logout">الخروج</a>
+      </nav>
+
+      <!-- شعار اليونسكو يسار -->
+      <div class="brand-logos left-logo">
+        <img src="in.png" alt="شعار اليونسكو">
+      </div>
+
+      <!-- زر القائمة -->
+      <button id="menuToggle" class="menu-toggle" aria-label="فتح القائمة" aria-controls="mobileMenu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav id="mobileMenu" class="links mobile" aria-label="قائمة الموبايل">
+      <a href="home.html" class="current">الرئيسية</a>
+      <a href="test.html">الاختبارات</a>
+      <a href="guide.html">الدليل</a>
+      <a href="ask.html">الاستشارة</a>
+      <a href="library.html">المكتبة الرقمية</a>
+      <a href="index.html" class="logout">الخروج</a>
+    </nav>
+  </header>
+
+  <!-- ================== MAIN ================== -->
+  <main>
+    <section class="hero">
+      <h1>بوابة الخدمات</h1>
+      <p>الوصول إلى الاختبارات، الأدلة، المكتبة الرقمية، وخدمات الاستشارة بسهولة.</p>
+    </section>
+
+    <section class="grid" aria-label="الخدمات">
+      <article class="card">
+        <div class="ic">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M6 12h12M12 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>الاختبارات</h3>
+        <p>تقييم الميول والسمات بصورة دقيقة ومبسطة.</p>
+        <a class="btn" href="test.html">ابدأ الاختبار</a>
+      </article>
+
+      <article class="card">
+        <div class="ic">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>دليل الطالب</h3>
+        <p>استعرض التخصصات والمسارات التعليمية المناسبة لك.</p>
+        <a class="btn" href="guide.html">فتح الدليل</a>
+      </article>
+
+      <article class="card">
+        <div class="ic">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="8" r="3" stroke="currentColor" stroke-width="2"/>
+            <path d="M4 20c0-4 4-6 8-6s8 2 8 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>الاستشارة</h3>
+        <p>حجز جلسة مع أخصائي التوجيه المهني للحصول على الإرشاد المناسب.</p>
+        <a class="btn" href="ask.html">حجز جلسة</a>
+      </article>
+
+      <article class="card">
+        <div class="ic">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="2"/>
+            <path d="M8 8h8M8 12h8M8 16h4" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <h3>المكتبة الرقمية</h3>
+        <p>مصادر إثرائية وملفات تعليمية تدعم مسارك المهني والعلمي.</p>
+        <a class="btn" href="library.html">تصفح المكتبة</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>© 2025 جميع الحقوق محفوظة — بوصلتي</footer>
+
+  <!-- ملفات JavaScript -->
+  <script src="js/navigation.js"></script>
+  <script src="js/security.js"></script>
+</body>
+</html>

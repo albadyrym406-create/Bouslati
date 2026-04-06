@@ -1,0 +1,159 @@
+Program_Name,Program_Code,Institution,Country,Admission_Requirements,Program_Type,Field
+"Medicine","SE008","National University of Ireland Galway","Ireland","النجاح في دبلوم التعليم العام|الحصول على معدل (95%) أو أعلى|(90) في مادة الرياضيات البحتة|(90) في مادة الفيزياء|(90) في مادة الكيمياء|اجتياز اللغة الإنجليزية|اجتياز اختبار BMAT أو UCAT حسب متطلبات الجامعة","بعثة خارجية","الصحة"
+"Medicine","SE021","National University of Ireland Galway","Ireland","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (95%)|(90) في الرياضيات البحتة|(90) في الفيزياء|(90) في الكيمياء|اجتياز اللغة الإنجليزية","بعثة خارجية","الصحة"
+"Medicine","SE012","National University of Ireland Galway","Ireland","النجاح في دبلوم التعليم العام|الحصول على معدل عام (90%) أو أعلى|(85) في مادة الفيزياء|(90) في مادة الرياضيات البحتة|(90) في مادة الكيمياء|اجتياز اللغة الإنجليزية","بعثة خارجية","الصحة"
+"Medicine","SE987","University of Manchester","United Kingdom","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (95%)|(90) في مادة الأحياء|(95) في مادة الكيمياء|(95) في مادة الفيزياء|(95) في مادة الرياضيات البحتة|اجتياز اللغة الإنجليزية","بعثة خارجية","الصحة"
+"Medicine","SE004","—","نيوزلندا","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (95%)|(90) في مادة الأحياء|(95) في مادة الكيمياء|(95) في مادة الفيزياء|(95) في مادة الرياضيات البحتة|اجتياز اللغة الإنجليزية","بعثة خارجية","الصحة"
+"Medicine","SE003","جامعة الخليج العربي","البحرين","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (95%)|(90) في مادة الأحياء|(95) في مادة الكيمياء|(95) في مادة الفيزياء|(95) في مادة الرياضيات البحتة|الحصول على (85) في مادة الرياضيات المتقدمة|اجتياز اللغة الإنجليزية","بعثة خارجية","الصحة"
+"Medicine","SE006","الكلية الملكية للجراحين","البحرين","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (95%)|(90) في مادة الأحياء|(95) في مادة الكيمياء|(95) في مادة الفيزياء|(95) في مادة الرياضيات البحتة|اجتياز اللغة الإنجليزية","بعثة خارجية","الصحة"
+"Prosthetics & Orthotics, Diagnostic/Medical Imaging, Radiography, Medical Physics or Physics with Medical Physics, Physiotherapy, Occupational Therapy, Speech & Language Therapy, Dietetics (NOT Nutrition), Podiatry, Neuro Science, Audiology","SE416","—","Ireland","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (85%)|(90) في مادة واحدة من: الأحياء أو الكيمياء أو الفيزياء أو الرياضيات البحتة|الحصول على (85) في اللغة الإنجليزية","بعثة خارجية","الصحة"
+"Medicine","MCS02","—","Ireland","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (95%)|(90) في الأحياء|(95) في الكيمياء|(95) في الرياضيات البحتة|(90) في الفيزياء|(90) في اللغة الإنجليزية","برنامج استثناء","الصحة"
+"Medicine","MCS03","University of Glasgow","United Kingdom","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (90%)|(95) في الأحياء|(95) في الكيمياء|(95) في الرياضيات البحتة|(95) في الفيزياء|(85) في اللغة الإنجليزية","برنامج استثناء","الصحة"
+"Dentistry","MCS05","University of Otago","New Zealand","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (90%)|(95) في الأحياء|(95) في الكيمياء|(95) في الرياضيات البحتة|(95) في الفيزياء|(90) في اللغة الإنجليزية","برنامج استثناء","الصحة"
+"Medical Laboratory","MCS06","—","New Zealand","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (85%)|(90) في الأحياء|(90) في الكيمياء|(90) في الفيزياء|(90) في الرياضيات البحتة|(85) في اللغة الإنجليزية","برنامج استثناء","الصحة"
+"Midwifery","MCS07","—","United Kingdom","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (90%)|(95) في الأحياء|(95) في الكيمياء|(95) في الرياضيات البحتة|(95) في الفيزياء|(85) في اللغة الإنجليزية","برنامج استثناء","الصحة"
+"Medical Imaging","MCS08","—","United Kingdom","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (90%)|(90) في الأحياء|(90) في الكيمياء|(90) في الفيزياء|(90) في الرياضيات البحتة|(85) في اللغة الإنجليزية","برنامج استثناء","الصحة"
+"Respiratory Therapist, Respiratory and Sleep Physiology","MCS09","—",United State of Ameirca ","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (85%)|(90) في الأحياء|(90) في الكيمياء|(90) في الفيزياء|(85) في الرياضيات البحتة|(85) في اللغة الإنجليزية","برنامج استثناء","الصحة"
+"Occupational Therapy","MCS10","—","United Kingdom","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (90%)|(95) في الأحياء|(95) في الكيمياء|(95) في الرياضيات البحتة|(95) في الفيزياء|(85) في اللغة الإنجليزية","برنامج استثناء","الصحة"
+"Physiotherapy","MCS11","—","New Zealand","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (90%)|(95) في الأحياء|(95) في الكيمياء|(95) في الرياضيات البحتة|(95) في الفيزياء|(85) في اللغة الإنجليزية","برنامج استثناء","الصحة"
+"Dental Hygiene/ Dental Therapy","MCS12","—","United Kingdom","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (90%)|(90) في الأحياء|(90) في الكيمياء|(90) في الرياضيات البحتة|(90) في الفيزياء|(90) في اللغة الإنجليزية","برنامج استثناء","الصحة"
+"Speech Therapy","MCS13","—","United Kingdom","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (90%)|(90) في الأحياء|(90) في الكيمياء|(95) في الرياضيات البحتة|(90) في الفيزياء|(85) في اللغة الإنجليزية","برنامج استثناء","الصحة"
+"Audiology","MCS14","—","United Kingdom","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (90%)|(90) في الأحياء|(90) في الكيمياء|(95) في الرياضيات البحتة|(90) في الفيزياء|(85) في اللغة الإنجليزية","برنامج استثناء","الصحة"
+"Medicine","MCS15","University of Aberdeen","United Kingdom","النجاح في دبلوم التعليم العام|الحصول على معدل عام لا يقل عن (90%)|(90) في الأحياء|(90) في الكيمياء|(95) في الرياضيات البحتة|(90) في الفيزياء|(85) في اللغة الإنجليزية","برنامج استثناء","الصحة"
+Program_Name,Program_Code,Institution,Country,Admission_Requirements,Program_Type,Field
+"Medicine","MCS16","University of Manchester, "United Kingdom","النجاح في دبلوم التعليم العام|المعدل العام (90%)|الأحياء (95)|الكيمياء (95)|الرياضيات البحتة (85)|الرياضيات المتقدمة (90)|الفيزياء (90)|اللغة الإنجليزية (90)","برنامج استثناء","الصحة"
+"Nursing","MCS17","-","Australia","النجاح في دبلوم التعليم العام|المعدل العام (85%)|الأحياء (90)|الكيمياء (90)|الرياضيات البحتة (90)|الفيزياء (90)|اللغة الإنجليزية (90)","برنامج استثناء","الصحة"
+"Nursing","MCS18","-","United State of Ameirca","النجاح في دبلوم التعليم العام|المعدل العام (85%)|الأحياء (90)|الكيمياء (90)|الرياضيات البحتة (80)|الفيزياء (90)|اللغة الإنجليزية (90)","برنامج استثناء","الصحة"
+"Medicine","SE818","Royal College of Surgeons  – Bahrain","Bahrain","النجاح في دبلوم التعليم العام|المعدل العام (95%)|الأحياء (95)|الكيمياء (95)|الرياضيات البحتة أو المتقدمة (90)|الفيزياء (90)|اللغة الإنجليزية (90)","منحة خارجية ","الصحة"
+"Medicine","SE819","جامعة الخليج العربي","Bahrain","النجاح في دبلوم التعليم العام|المعدل العام (95%)|الأحياء (95)|الكيمياء (95)|الرياضيات البحتة أو المتقدمة (90)|الفيزياء (90)|اللغة الإنجليزية (90)","منحة خارجية ","الصحة"
+"Law","BS227","University of Buraimi","Oman","النجاح في دبلوم التعليم العام|المعدل العام (85%)|اللغة العربية (65)|اللغة الإنجليزية (65)","بعثة داخلية","الصحة"
+"Engineering","BS215","University of alsharqeia","Oman","النجاح في دبلوم التعليم العام|المعدل العام (70%)|الرياضيات البحتة أو المتقدمة (70)|الفيزياء (70)|اللغة الإنجليزية (70)","بعثة داخلية","الصحة"
+
+Mechanical Engineering,EN011,Georgia Tech,USA,"معدل 92%؛ رياضيات 90%؛ فيزياء 90%; IELTS 6.5",بعثة خارجية,الهندسة والتقنيات ذات الصلة
+Electrical Engineering,EN012,University of Manchester,UK,"معدل 90%؛ رياضيات 85%؛ فيزياء 85%; IELTS 6.0",بعثة خارجية,الهندسة والتقنيات ذات الصلة
+Civil Engineering,EN013,KU Leuven,Belgium,"معدل 88%؛ رياضيات 80%؛ فيزياء 80%; IELTS 6.0",بعثة خارجية,الهندسة والتقنيات ذات الصلة
+Chemical Engineering,EN014,University of Bahrain,Bahrain,"معدل 85%؛ كيمياء 80%",منحة خليجية,الهندسة والتقنيات ذات الصلة
+Petroleum Engineering,EN015,KFUPM,Saudi Arabia,"معدل 90%؛ رياضيات 85%؛ فيزياء 85%",منحة خليجية,الهندسة والتقنيات ذات الصلة
+Aerospace Engineering,EN016,Politecnico di Milano,Italy,"معدل 92%؛ فيزياء 90%; رياضيات 90%; IELTS 6.5",بعثة خارجية,الهندسة والتقنيات ذات الصلة
+Biomedical Engineering,EN017,Sultan Qaboos University,Oman,"معدل 87%؛ أحياء 80%; رياضيات 75%",برنامج حكومي,الهندسة والتقنيات ذات الصلة
+Computer Engineering,EN018,University of Kuwait,Kuwait,"معدل 82%؛ رياضيات 80%",منحة خليجية,الهندسة والتقنيات ذات الصلة
+Industrial Engineering,EN019,University of Leeds,UK,"معدل 88%؛ رياضيات 80%; IELTS 6.0",بعثة خارجية,الهندسة والتقنيات ذات الصلة
+Mechatronics Engineering,EN020,Caledonian College of Engineering,Oman,"معدل 80%؛ رياضيات 75%; فيزياء 70%",برنامج حكومي,الهندسة والتقنيات ذات الصلة
+Computer Science,IT021,Monash University,Australia,"معدل 85%؛ رياضيات 80%; IELTS 6.0",بعثة خارجية,تكنولوجيا المعلومات
+Cyber Security,IT022,Georgia Institute of Technology,USA,"معدل 88%؛ رياضيات 85%; IELTS 6.5",بعثة خارجية,تكنولوجيا المعلومات
+Software Engineering,IT023,University of Glasgow,UK,"معدل 84%؛ رياضيات 80%; IELTS 6.0",بعثة خارجية,تكنولوجيا المعلومات
+Information Systems,IT024,NUS,Singapore,"معدل 90%؛ رياضيات 85%; IELTS 6.5",بعثة خارجية,تكنولوجيا المعلومات
+Artificial Intelligence,IT025,Sultan Qaboos University,Oman,"معدل 82%؛ رياضيات 75%",برنامج حكومي,تكنولوجيا المعلومات
+Network Engineering,IT026,Middle East College,Oman,"معدل 75%؛ رياضيات 70%",برنامج حكومي,تكنولوجيا المعلومات
+Data Science,IT027,University of Sharjah,UAE,"معدل 80%؛ رياضيات 75%; IELTS 5.5",منحة خليجية,تكنولوجيا المعلومات
+Information Security,IT028,University of Bahrain,Bahrain,"معدل 78%; رياضيات 75%",منحة خليجية,تكنولوجيا المعلومات
+Cloud Computing,IT029,University of Toronto,Canada,"معدل 88%; رياضيات 85%; IELTS 6.5",بعثة خارجية,تكنولوجيا المعلومات
+Digital Forensics,IT030,KU Leuven,Belgium,"معدل 86%; رياضيات 80%; IELTS 6.0",بعثة خارجية,تكنولوجيا المعلومات
+
+Physics,SC031,University of Cambridge,UK,"معدل 92%؛ رياضيات 90%; فيزياء 90%; IELTS 6.5",بعثة خارجية,العلوم الطبيعية والفيزيائية
+Chemistry,SC032,University of Melbourne,Australia,"معدل 88%; كيمياء 85%; IELTS 6.0",بعثة خارجية,العلوم الطبيعية والفيزيائية
+Biology,SC033,University of Qatar,Qatar,"معدل 80%; أحياء 75%",منحة خليجية,العلوم الطبيعية والفيزيائية
+Environmental Science,SC034,Sultan Qaboos University,Oman,"معدل 78%; أحياء أو كيمياء 75%",برنامج حكومي,العلوم الطبيعية والفيزيائية
+Mathematics,SC035,University of Toronto,Canada,"معدل 90%; رياضيات 90%; IELTS 6.5",بعثة خارجية,العلوم الطبيعية والفيزيائية
+Geology,SC036,University of Leeds,UK,"معدل 85%; جيولوجيا/أحياء/كيمياء 80%; IELTS 6.0",بعثة خارجية,العلوم الطبيعية والفيزيائية
+Environmental Engineering,SC037,University of Bahrain,Bahrain,"معدل 82%; رياضيات 75%; فيزياء 75%",منحة خليجية,العلوم الطبيعية والفيزيائية
+Marine Science,SC038,University of Waikato,New Zealand,"معدل 84%; أحياء 80%; IELTS 6.0",بعثة خارجية,العلوم الطبيعية والفيزيائية
+Astronomy,SC039,University of Arizona,USA,"معدل 90%; رياضيات 85%; فيزياء 85%; IELTS 6.5",بعثة خارجية,العلوم الطبيعية والفيزيائية
+Statistics,SC040,University of Sharjah,UAE,"معدل 78%; رياضيات 75%",منحة خليجية,العلوم الطبيعية والفيزيائية
+
+Business Administration,BS041,University of Leeds,UK,"معدل 82%; إنجليزي 75%; IELTS 6.0",بعثة خارجية,الإدارة والمعاملات التجارية
+Accounting,BS042,Monash University,Australia,"معدل 85%; رياضيات 75%; IELTS 6.0",بعثة خارجية,الإدارة والمعاملات التجارية
+Finance,BS043,University of Toronto,Canada,"معدل 88%; رياضيات 80%; IELTS 6.5",بعثة خارجية,الإدارة والمعاملات التجارية
+Marketing,BS044,Sultan Qaboos University,Oman,"معدل 75%; إنجليزي 70%",برنامج حكومي,الإدارة والمعاملات التجارية
+Logistics Management,BS045,Gulf College,Oman,"معدل 70%",برنامج حكومي,الإدارة والمعاملات التجارية
+Human Resources,BS046,University of Sharjah,UAE,"معدل 78%; إنجليزي 70%",منحة خليجية,الإدارة والمعاملات التجارية
+Entrepreneurship,BS047,University of Bahrain,Bahrain,"معدل 76%; إنجليزي 70%",منحة خليجية,الإدارة والمعاملات التجارية
+Economics,BS048,University of Oxford,UK,"معدل 95%; رياضيات 90%; IELTS 7.0",بعثة خارجية,الإدارة والمعاملات التجارية
+E-Commerce,BS049,University of Nizwa,Oman,"معدل 72%; إنجليزي 65%",برنامج حكومي,الإدارة والمعاملات التجارية
+Business Analytics,BS050,NUS,Singapore,"معدل 90%; رياضيات 85%; IELTS 6.5",بعثة خارجية,الإدارة والمعاملات التجارية
+Sociology,CU051,University of Toronto,Canada,"معدل 85%; إنجليزي 80%; IELTS 6.0",بعثة خارجية,المجتمع والثقافة
+Psychology,CU052,University of Cambridge,UK,"معدل 92%; أحياء 85%; IELTS 6.5",بعثة خارجية,المجتمع والثقافة
+Social Work,CU053,University of Sharjah,UAE,"معدل 75%; إنجليزي 70%",منحة خليجية,المجتمع والثقافة
+International Relations,CU054,University of Qatar,Qatar,"معدل 78%; إنجليزي 70%",منحة خليجية,المجتمع والثقافة
+Media Studies,CU055,University of Leeds,UK,"معدل 82%; إنجليزي 75%; IELTS 6.0",بعثة خارجية,المجتمع والثقافة
+Anthropology,CU056,University of Arizona,USA,"معدل 85%; إنجليزي 75%; IELTS 6.0",بعثة خارجية,المجتمع والثقافة
+Political Science,CU057,Sultan Qaboos University,Oman,"معدل 80%; إنجليزي 70%",برنامج حكومي,المجتمع والثقافة
+Public Policy,CU058,Monash University,Australia,"معدل 84%; إنجليزي 75%; IELTS 6.0",بعثة خارجية,المجتمع والثقافة
+Journalism,CU059,Gulf College,Oman,"معدل 70%",برنامج حكومي,المجتمع والثقافة
+Cultural Studies,CU060,University of Bahrain,Bahrain,"معدل 76%",منحة خليجية,المجتمع والثقافة
+
+Graphic Design,AR061,Parsons School of Design,USA,"معدل 85%; ملف أعمال (Portfolio); IELTS 6.0",بعثة خارجية,الفنون الإبداعية
+Interior Design,AR062,University of Arts London,UK,"معدل 88%; Portfolio; IELTS 6.0",بعثة خارجية,الفنون الإبداعية
+Fine Arts,AR063,University of Sharjah,UAE,"معدل 75%; Portfolio",منحة خليجية,الفنون الإبداعية
+Animation,AR064,SCAD,USA,"معدل 85%; Portfolio; IELTS 6.0",بعثة خارجية,الفنون الإبداعية
+Photography,AR065,University of Qatar,Qatar,"معدل 70%; Portfolio",منحة خليجية,الفنون الإبداعية
+Music Performance,AR066,Berklee College of Music,USA,"معدل 80%; اختبار أداء (Audition)",بعثة خارجية,الفنون الإبداعية
+Theatre Arts,AR067,University of Leeds,UK,"معدل 82%; Audition; IELTS 6.0",بعثة خارجية,الفنون الإبداعية
+Visual Communication,AR068,Middle East College,Oman,"معدل 72%; Portfolio",برنامج حكومي,الفنون الإبداعية
+Architecture Arts,AR069,University of Bahrain,Bahrain,"معدل 78%; Portfolio",منحة خليجية,الفنون الإبداعية
+Fashion Design,AR070,University of Nizwa,Oman,"معدل 70%; Portfolio",برنامج حكومي,الفنون الإبداعية
+
+Law,LA071,University of Oxford,UK,"معدل 95%; إنجليزي 90%; IELTS 7.0",بعثة خارجية,الحقوق والفلسفة
+International Law,LA072,University of Melbourne,Australia,"معدل 90%; إنجليزي 85%; IELTS 6.5",بعثة خارجية,الحقوق والفلسفة
+Criminal Justice,LA073,University of Sharjah,UAE,"معدل 78%",منحة خليجية,الحقوق والفلسفة
+Public Law,LA074,University of Qatar,Qatar,"معدل 80%; إنجليزي 75%",منحة خليجية,الحقوق والفلسفة
+Sharia & Law,LA075,Sultan Qaboos University,Oman,"معدل 82%",برنامج حكومي,الحقوق والفلسفة
+Philosophy,LA076,University of Toronto,Canada,"معدل 85%; IELTS 6.0",بعثة خارجية,الحقوق والفلسفة
+Political Philosophy,LA077,University of Arizona,USA,"معدل 88%; IELTS 6.0",بعثة خارجية,الحقوق والفلسفة
+Legal Studies,LA078,Gulf College,Oman,"معدل 70%",برنامج حكومي,الحقوق والفلسفة
+International Arbitration,LA079,University of Bahrain,Bahrain,"معدل 76%",منحة خليجية,الحقوق والفلسفة
+Human Rights,LA080,NUS,Singapore,"معدل 90%; IELTS 6.5",بعثة خارجية,الحقوق والفلسفة
+
+Primary Education,ED081,Sultan Qaboos University,Oman,"معدل 78%; إنجليزي 70%",برنامج حكومي,التربية
+Early Childhood Education,ED082,University of Leeds,UK,"معدل 85%; IELTS 6.0",بعثة خارجية,التربية
+Educational Technology,ED083,Monash University,Australia,"معدل 84%; IELTS 6.0",بعثة خارجية,التربية
+Special Education,ED084,University of Sharjah,UAE,"معدل 75%",منحة خليجية,التربية
+Curriculum & Instruction,ED085,University of Toronto,Canada,"معدل 90%; IELTS 6.5",بعثة خارجية,التربية
+Physical Education,ED086,University of Bahrain,Bahrain,"معدل 70%",منحة خليجية,التربية
+Educational Leadership,ED087,NUS,Singapore,"معدل 88%; IELTS 6.5",بعثة خارجية,التربية
+Teaching English,ED088,University of Nizwa,Oman,"معدل 72%; إنجليزي 70%",برنامج حكومي,التربية
+Mathematics Education,ED089,University of Qatar,Qatar,"معدل 78%",منحة خليجية,التربية
+Science Education,ED090,University of Arizona,USA,"معدل 88%; IELTS 6.0",بعثة خارجية,التربية
+Architecture,AR091,University of Manchester,UK,"معدل 90%; رياضيات 85%; Portfolio; IELTS 6.5",بعثة خارجية,العمارة والإنشاء
+Civil Architecture,AR092,University of Leeds,UK,"معدل 88%; رياضيات 85%; IELTS 6.0",بعثة خارجية,العمارة والإنشاء
+Urban Planning,AR093,University of Toronto,Canada,"معدل 85%; IELTS 6.0",بعثة خارجية,العمارة والإنشاء
+Interior Architecture,AR094,University of Sharjah,UAE,"معدل 75%; Portfolio",منحة خليجية,العمارة والإنشاء
+Construction Management,AR095,Monash University,Australia,"معدل 82%; رياضيات 80%; IELTS 6.0",بعثة خارجية,العمارة والإنشاء
+Landscape Architecture,AR096,NUS,Singapore,"معدل 88%; Portfolio; IELTS 6.5",بعثة خارجية,العمارة والإنشاء
+Building Engineering,AR097,Sultan Qaboos University,Oman,"معدل 80%; رياضيات 75%",برنامج حكومي,العمارة والإنشاء
+Quantity Surveying,AR098,University of Bahrain,Bahrain,"معدل 76%",منحة خليجية,العمارة والإنشاء
+Architectural Design,AR099,Gulf College,Oman,"معدل 70%; Portfolio",برنامج حكومي,العمارة والإنشاء
+Smart Building Technology,AR100,University of Queensland,Australia,"معدل 85%; رياضيات 80%; IELTS 6.0",بعثة خارجية,العمارة والإنشاء
+
+Agricultural Science,AG101,University of Queensland,Australia,"معدل 85%; أحياء 80%; IELTS 6.0",بعثة خارجية,الزراعة والبيئة
+Environmental Science,AG102,University of Leeds,UK,"معدل 88%; أحياء/كيمياء 80%; IELTS 6.0",بعثة خارجية,الزراعة والبيئة
+Food Science,AG103,Sultan Qaboos University,Oman,"معدل 78%; أحياء 75%",برنامج حكومي,الزراعة والبيئة
+Marine Biology,AG104,University of Queensland,Australia,"معدل 88%; أحياء 85%; IELTS 6.0",بعثة خارجية,الزراعة والبيئة
+Water Resource Management,AG105,University of Sharjah,UAE,"معدل 75%; أحياء/علوم بيئية 70%",منحة خليجية,الزراعة والبيئة
+Fisheries Science,AG106,University of Nizwa,Oman,"معدل 72%",برنامج حكومي,الزراعة والبيئة
+Climate Change Studies,AG107,NUS,Singapore,"معدل 90%; IELTS 6.5",بعثة خارجية,الزراعة والبيئة
+Horticulture,AG108,University of Bahrain,Bahrain,"معدل 70%",منحة خليجية,الزراعة والبيئة
+Environmental Engineering,AG109,University of Arizona,USA,"معدل 88%; رياضيات 85%; IELTS 6.0",بعثة خارجية,الزراعة والبيئة
+Renewable Energy & Environment,AG110,University of Toronto,Canada,"معدل 90%; رياضيات 85%; IELTS 6.5",بعثة خارجية,الزراعة والبيئة
+
+Special Education (Hearing Impairment),SP111,University of Leeds,UK,"معدل 85%; IELTS 6.0",بعثة خارجية,البرامج المخصصة للطلبة ذوي الإعاقات الخاصة
+Special Education (Visual Impairment),SP112,Monash University,Australia,"معدل 84%; IELTS 6.0",بعثة خارجية,البرامج المخصصة للطلبة ذوي الإعاقات الخاصة
+Speech Therapy (Disability Track),SP113,Sultan Qaboos University,Oman,"معدل 80%",برنامج حكومي,البرامج المخصصة للطلبة ذوي الإعاقات الخاصة
+Physiotherapy Disability Track,SP114,University of Sharjah,UAE,"معدل 75%",منحة خليجية,البرامج المخصصة للطلبة ذوي الإعاقات الخاصة
+Assistive Technology,SP115,NUS,Singapore,"معدل 88%; IELTS 6.5",بعثة خارجية,البرامج المخصصة للطلبة ذوي الإعاقات الخاصة
+Rehabilitation Sciences,SP116,University of Bahrain,Bahrain,"معدل 70%",منحة خليجية,البرامج المخصصة للطلبة ذوي الإعاقات الخاصة
+Learning Disabilities,SP117,Gulf College,Oman,"معدل 72%",برنامج حكومي,البرامج المخصصة للطلبة ذوي الإعاقات الخاصة
+Autism Support Studies,SP118,University of Toronto,Canada,"معدل 85%; IELTS 6.0",بعثة خارجية,البرامج المخصصة للطلبة ذوي الإعاقات الخاصة
+Behavioral Therapy,SP119,University of Arizona,USA,"معدل 88%; IELTS 6.0",بعثة خارجية,البرامج المخصصة للطلبة ذوي الإعاقات الخاصة
+Inclusive Education,SP120,University of Qatar,Qatar,"معدل 78%",منحة خليجية,البرامج المخصصة للطلبة ذوي الإعاقات الخاصة
+
+Data Science & Economics,MD121,University of Toronto,Canada,"معدل 90%; رياضيات 90%; IELTS 6.5",بعثة خارجية,برامج دراسية متعددة التخصصات
+Bioinformatics,MD122,Monash University,Australia,"معدل 88%; أحياء 85%; رياضيات 85%; IELTS 6.0",بعثة خارجية,برامج دراسية متعددة التخصصات
+Artificial Intelligence & Psychology,MD123,University of Leeds,UK,"معدل 85%; رياضيات 80%; IELTS 6.0",بعثة خارجية,برامج دراسية متعددة التخصصات
+Environmental Engineering & Policy,MD124,NUS,Singapore,"معدل 90%; IELTS 6.5",بعثة خارجية,برامج دراسية متعددة التخصصات
+Sustainable Development,MD125,University of Bahrain,Bahrain,"معدل 70%",منحة خليجية,برامج دراسية متعددة التخصصات
+Health Informatics,MD126,Sultan Qaboos University,Oman,"معدل 82%; رياضيات 75%",برنامج حكومي,برامج دراسية متعددة التخصصات
+Business & IT Integration,MD127,Gulf College,Oman,"معدل 72%",برنامج حكومي,برامج دراسية متعددة التخصصات
+Robotics & Education,MD128,University of Sharjah,UAE,"معدل 75%; رياضيات 70%",منحة خليجية,برامج دراسية متعددة التخصصات
+Cyber-Law & Digital Society,MD129,University of Arizona,USA,"معدل 88%; IELTS 6.0",بعثة خارجية,برامج دراسية متعددة التخصصات
+Media Technology,MD130,University of Qatar,Qatar,"معدل 78%",منحة خليجية,برامج دراسية متعددة التخصصات

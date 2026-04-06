@@ -1,0 +1,216 @@
+/* ================== صفحة المكتبة الرقمية (للأخصائي) ================== */
+
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 16px 80px;
+  text-align: center;
+}
+
+.hero {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 36px;
+  box-shadow: var(--shadow);
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  color: var(--brand-dark);
+}
+
+.hero p {
+  color: var(--muted);
+  margin: 0;
+  font-size: 15px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  color: var(--brand-dark);
+}
+
+.card p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: 800;
+  background: linear-gradient(180deg, var(--brand), var(--brand-dark));
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.back-btn {
+  display: inline-block;
+  margin: 30px auto 0;
+  background: var(--brand-light);
+  color: var(--brand-dark);
+  border: none;
+  padding: 10px 24px;
+  border-radius: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 6px 16px rgba(21, 71, 52, 0.15);
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #d9f0e4;
+  transform: translateY(-1px);
+}
+
+section.hidden {
+  display: none;
+}
+
+/* بطاقة إضافة كتاب */
+.form-card {
+  margin-top: 25px;
+  text-align: right;
+  background: var(--card);
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 22px 20px;
+}
+
+.form-card h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: var(--brand-dark);
+  text-align: right;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 10px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--brand-dark);
+  margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="url"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--ring);
+  font-family: 'Cairo', sans-serif;
+  font-size: 13px;
+  resize: vertical;
+  min-height: 38px;
+}
+
+textarea {
+  min-height: 70px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--brand);
+  background: #f7fbf9;
+}
+
+.form-actions {
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.form-actions button {
+  border: none;
+  cursor: pointer;
+  font-weight: 800;
+  border-radius: 10px;
+  padding: 8px 18px;
+  font-family: 'Cairo', sans-serif;
+}
+
+#addBookBtn {
+  background: linear-gradient(180deg, var(--brand), var(--brand-dark));
+  color: #fff;
+  box-shadow: 0 6px 14px rgba(21, 71, 52, 0.18);
+}
+
+#addBookBtn:hover {
+  transform: translateY(-1px);
+}
+
+#resetBookBtn {
+  background: #eef2f1;
+  color: #555;
+}
+
+.msg {
+  font-size: 13px;
+  color: #16a34a;
+}
+
+.msg.error {
+  color: #b91c1c;
+}
+
+@media (max-width: 700px) {
+  .form-card {
+    text-align: right;
+  }
+  main {
+    text-align: center;
+  }
+}

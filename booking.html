@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>بوصلتي — حجوزات الاستشارة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet"/>
+
+  <!-- ملفات CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/booking.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="brand-logos"><img src="in.png" alt="شعار اليونسكو"></div>
+
+    <nav class="links desktop">
+      <a href="teach.html">الرئيسية</a>
+      <a href="guide.html">الدليل</a>
+      <a href="library2.html">المكتبة الرقمية</a>
+      <a href="test_result.html">الاختبارات</a>
+      <a href="#" class="current">الاستشارة</a>
+      <a href="index.html" class="logout">الخروج</a>
+    </nav>
+
+    <button id="menuToggle" class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none">
+        <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <div class="brand-logos"><img src="logo.png" alt="شعار المدرسة"></div>
+  </div>
+
+  <nav id="mobileMenu" class="links mobile" aria-label="قائمة الموبايل">
+    <a href="teach.html">الرئيسية</a>
+    <a href="guide.html">الدليل</a>
+    <a href="library2.html">المكتبة الرقمية</a>
+    <a href="test_result.html">الاختبارات</a>
+    <a href="#" class="current">الاستشارة</a>
+    <a href="index.html" class="logout">الخروج</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>حجوزات الاستشارة</h1>
+    <p>استعرض مواعيد الاستشارة على مستوى الشهر. أيام العمل (الأحد–الخميس) باللون الأخضر، والأيام التي تحتوي على مواعيد باللون الأصفر.</p>
+  </section>
+
+  <section class="calendar-card">
+    <div class="cal-header">
+      <button id="prevMonth">‹ الشهر السابق</button>
+      <div id="monthLabel" class="cal-title"></div>
+      <button id="nextMonth">الشهر التالي ›</button>
+    </div>
+
+    <div class="weekdays">
+      <div>الأحد</div>
+      <div>الإثنين</div>
+      <div>الثلاثاء</div>
+      <div>الأربعاء</div>
+      <div>الخميس</div>
+      <div>الجمعة</div>
+      <div>السبت</div>
+    </div>
+
+    <div id="calendarGrid" class="calendar-grid"></div>
+  </section>
+
+  <section id="dayDetails">
+    <div id="dayTitle">اختر يومًا من التقويم لعرض مواعيد الاستشارة.</div>
+    <div id="appointmentsList" class="appointments"></div>
+  </section>
+</main>
+
+<footer>© 2025 جميع الحقوق محفوظة — بوصلتي</footer>
+
+<!-- ملفات JavaScript -->
+<script src="js/navigation.js"></script>
+<script type="module" src="js/supabaseClient.js"></script>
+<script type="module" src="js/booking.js"></script>
+</body>
+</html>

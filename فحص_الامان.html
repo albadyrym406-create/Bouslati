@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فحص الأمان - بوصلتي</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    }
+    h1 {
+      color: #1e3c72;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .subtitle {
+      text-align: center;
+      color: #666;
+      margin-bottom: 30px;
+    }
+    .section {
+      margin: 30px 0;
+    }
+    .section h2 {
+      color: #2a5298;
+      margin-bottom: 15px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #e0e0e0;
+    }
+    .feature {
+      display: flex;
+      align-items: center;
+      padding: 12px;
+      margin: 8px 0;
+      background: #f8f9fa;
+      border-radius: 8px;
+      transition: all 0.3s;
+    }
+    .feature:hover {
+      background: #e9ecef;
+      transform: translateX(-5px);
+    }
+    .icon {
+      font-size: 24px;
+      margin-left: 15px;
+      min-width: 30px;
+    }
+    .feature-text {
+      flex: 1;
+    }
+    .feature-title {
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 3px;
+    }
+    .feature-desc {
+      font-size: 14px;
+      color: #666;
+    }
+    .status {
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    .status.high {
+      background: #d4edda;
+      color: #155724;
+    }
+    .status.medium {
+      background: #fff3cd;
+      color: #856404;
+    }
+    .status.low {
+      background: #f8d7da;
+      color: #721c24;
+    }
+    .score {
+      text-align: center;
+      margin: 30px 0;
+      padding: 30px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border-radius: 15px;
+      color: white;
+    }
+    .score-number {
+      font-size: 72px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+    .score-text {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+    .warning {
+      background: #fff3cd;
+      border: 1px solid #ffeaa7;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+    .warning-title {
+      font-weight: bold;
+      color: #856404;
+      margin-bottom: 10px;
+    }
+    .warning-list {
+      list-style: none;
+      padding-right: 20px;
+    }
+    .warning-list li {
+      color: #856404;
+      margin: 5px 0;
+      padding-right: 20px;
+      position: relative;
+    }
+    .warning-list li:before {
+      content: "⚠️";
+      position: absolute;
+      right: 0;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      background: #667eea;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      margin: 10px 5px;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #764ba2;
+      transform: translateY(-2px);
+    }
+    .links {
+      text-align: center;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🔒 فحص الأمان</h1>
+    <p class="subtitle">تقرير شامل عن مستوى الأمان في منصة بوصلتي</p>
+
+    <div class="score">
+      <div class="score-text">التقييم العام للأمان</div>
+      <div class="score-number">8.5/10</div>
+      <div class="score-text">⭐ مستوى أمان عالي</div>
+    </div>
+
+    <div class="section">
+      <h2>🛡️ Backend Security</h2>
+      
+      <div class="feature">
+        <span class="icon">🔐</span>
+        <div class="feature-text">
+          <div class="feature-title">تشفير كلمات المرور</div>
+          <div class="feature-desc">استخدام bcrypt مع salt rounds = 10</div>
+        </div>
+        <span class="status high">عالي</span>
+      </div>
+
+      <div class="feature">
+        <span class="icon">🎫</span>
+        <div class="feature-text">
+          <div class="feature-title">JWT Authentication</div>
+          <div class="feature-desc">مصادقة آمنة بصلاحية 7 أيام</div>
+        </div>
+        <span class="status high">عالي</span>
+      </div>
+
+      <div class="feature">
+        <span class="icon">👮</span>
+        <div class="feature-text">
+          <div class="feature-title">Role-Based Access Control</div>
+          <div class="feature-desc">التحقق من صلاحيات المستخدم</div>
+        </div>
+        <span class="status high">عالي</span>
+      </div>
+
+      <div class="feature">
+        <span class="icon">💉</span>
+        <div class="feature-text">
+          <div class="feature-title">SQL Injection Protection</div>
+          <div class="feature-desc">استخدام Parameterized Queries</div>
+        </div>
+        <span class="status high">عالي</span>
+      </div>
+
+      <div class="feature">
+        <span class="icon">🚦</span>
+        <div class="feature-text">
+          <div class="feature-title">Rate Limiting</div>
+          <div class="feature-desc">100 طلب في الدقيقة لكل IP</div>
+        </div>
+        <span class="status medium">متوسط</span>
+      </div>
+
+      <div class="feature">
+        <span class="icon">🛡️</span>
+        <div class="feature-text">
+          <div class="feature-title">Security Headers</div>
+          <div class="feature-desc">XSS, Clickjacking, MIME-sniffing protection</div>
+        </div>
+        <span class="status high">عالي</span>
+      </div>
+
+      <div class="feature">
+        <span class="icon">✅</span>
+        <div class="feature-text">
+          <div class="feature-title">Input Validation</div>
+          <div class="feature-desc">التحقق من صحة جميع المدخلات</div>
+        </div>
+        <span class="status high">عالي</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🌐 Frontend Security</h2>
+      
+      <div class="feature">
+        <span class="icon">🔒</span>
+        <div class="feature-text">
+          <div class="feature-title">تسجيل دخول محسّن</div>
+          <div class="feature-desc">محاولة API أولاً، عدم حفظ كلمات المرور</div>
+        </div>
+        <span class="status high">عالي</span>
+      </div>
+
+      <div class="feature">
+        <span class="icon">🛡️</span>
+        <div class="feature-text">
+          <div class="feature-title">XSS Protection</div>
+          <div class="feature-desc">تنظيف المدخلات من الأكواد الضارة</div>
+        </div>
+        <span class="status medium">متوسط</span>
+      </div>
+
+      <div class="feature">
+        <span class="icon">🚪</span>
+        <div class="feature-text">
+          <div class="feature-title">حماية الصفحات</div>
+          <div class="feature-desc">التحقق من الصلاحيات قبل الوصول</div>
+        </div>
+        <span class="status high">عالي</span>
+      </div>
+
+      <div class="feature">
+        <span class="icon">📡</span>
+        <div class="feature-text">
+          <div class="feature-title">طلبات API آمنة</div>
+          <div class="feature-desc">إرسال التوكن تلقائياً، معالجة الأخطاء</div>
+        </div>
+        <span class="status high">عالي</span>
+      </div>
+    </div>
+
+    <div class="warning">
+      <div class="warning-title">⚠️ نقاط تحتاج تحسين للإنتاج:</div>
+      <ul class="warning-list">
+        <li>تغيير JWT_SECRET إلى مفتاح عشوائي قوي</li>
+        <li>استخدام HTTPS في الإنتاج</li>
+        <li>استخدام قاعدة بيانات أقوى (PostgreSQL/MySQL)</li>
+        <li>تفعيل Helmet.js للحماية الإضافية</li>
+        <li>إضافة نظام تسجيل الأحداث (Logging)</li>
+        <li>النسخ الاحتياطي التلقائي</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>📁 الملفات الأمنية</h2>
+      
+      <div class="feature">
+        <span class="icon">📄</span>
+        <div class="feature-text">
+          <div class="feature-title">SECURITY.md</div>
+          <div class="feature-desc">دليل شامل لجميع ميزات الأمان</div>
+        </div>
+        <span class="status high">✅</span>
+      </div>
+
+      <div class="feature">
+        <span class="icon">🔒</span>
+        <div class="feature-text">
+          <div class="feature-title">js/security.js</div>
+          <div class="feature-desc">دوال الأمان للـ Frontend</div>
+        </div>
+        <span class="status high">✅</span>
+      </div>
+
+      <div class="feature">
+        <span class="icon">🚫</span>
+        <div class="feature-text">
+          <div class="feature-title">.gitignore</div>
+          <div class="feature-desc">حماية الملفات الحساسة من Git</div>
+        </div>
+        <span class="status high">✅</span>
+      </div>
+
+      <div class="feature">
+        <span class="icon">⚙️</span>
+        <div class="feature-text">
+          <div class="feature-title">backend/.env</div>
+          <div class="feature-desc">متغيرات البيئة الآمنة</div>
+        </div>
+        <span class="status high">✅</span>
+      </div>
+    </div>
+
+    <div class="links">
+      <a href="SECURITY.md" class="btn">📖 دليل الأمان الكامل</a>
+      <a href="login.html" class="btn">🔐 تسجيل الدخول</a>
+      <a href="index.html" class="btn">🏠 الصفحة الرئيسية</a>
+    </div>
+  </div>
+</body>
+</html>

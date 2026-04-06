@@ -1,0 +1,194 @@
+/* ================== صفحة المكتبة الرقمية ================== */
+
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+.hero {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 36px;
+  box-shadow: var(--shadow);
+  margin-bottom: 40px;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  color: var(--brand-dark);
+}
+
+.hero p {
+  color: var(--muted);
+  margin: 0;
+  font-size: 15px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  color: var(--brand-dark);
+}
+
+.card p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: 800;
+  background: linear-gradient(180deg, var(--brand), var(--brand-dark));
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.back-btn {
+  display: inline-block;
+  margin: 30px auto 0;
+  background: var(--brand-light);
+  color: var(--brand-dark);
+  border: none;
+  padding: 10px 24px;
+  border-radius: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 6px 16px rgba(21, 71, 52, 0.15);
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #d9f0e4;
+  transform: translateY(-1px);
+}
+
+section.hidden {
+  display: none;
+}
+
+/* ==================== موبايل / شاشات صغيرة ==================== */
+@media (max-width: 900px) {
+  .nav {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    padding: 10px 10px;
+    row-gap: 8px;
+  }
+
+  .brand-logos img {
+    height: 44px;
+  }
+
+  .links.desktop {
+    justify-content: center;
+    gap: 4px;
+  }
+
+  .links a {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+
+  main {
+    padding: 24px 12px 50px;
+  }
+
+  .hero {
+    padding: 20px 14px;
+    border-radius: 18px;
+  }
+
+  .hero h1 {
+    font-size: 20px;
+    margin-bottom: 6px;
+  }
+
+  .hero p {
+    font-size: 13px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 22px;
+  }
+
+  .card {
+    padding: 18px 14px;
+    border-radius: 16px;
+  }
+
+  .card h3 {
+    font-size: 16px;
+  }
+
+  .card p {
+    font-size: 13px;
+  }
+
+  .btn {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+
+  .back-btn {
+    margin-top: 20px;
+    padding: 8px 18px;
+    font-size: 13px;
+  }
+
+  footer {
+    font-size: 12px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .links a {
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+
+  .hero h1 {
+    font-size: 18px;
+  }
+
+  .hero p {
+    font-size: 12px;
+  }
+}

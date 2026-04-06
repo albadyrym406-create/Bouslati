@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>دليل التخصصات</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+
+  <!-- ملفات CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/guide.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="nav">
+    <div class="brand-logos"><img src="logo.png"/></div>
+
+    <nav class="links desktop">
+      <a href="home.html">الرئيسية</a>
+      <a href="guide.html" class="current">دليل الطالب</a>
+      <a href="library.html">المكتبة الرقمية</a>
+      <a href="test.html">اختبار السمات</a>
+      <a href="ask.html">الاستشارة</a>
+      <a href="index.html" class="logout">الخروج</a>
+    </nav>
+
+    <div class="brand-logos"><img src="in.png"/></div>
+  </div>
+</header>
+
+<main>
+
+  <section class="panel">
+    <h2>دليل التخصصات</h2>
+    <p class="intro">ابحث عن التخصصات حسب المجال، نوع البرنامج، ومكان الدراسة، أو بالرمز مباشرة.</p>
+    <a class="btn-outline" href="StudentGuide2025.pdf" target="_blank">تحميل دليل الطالب (PDF)</a>
+  </section>
+
+  <div class="filters-wrap">
+    <section class="filters">
+      <div class="row">
+        <div>
+          <label>اختر المجال</label>
+          <select id="field">
+            <option value="all" selected>الكل</option>
+            <option value="الصحة">الصحة</option>
+            <option value="برامج دراسية متعددة التخصصات">برامج دراسية متعددة التخصصات</option>
+            <option value="العلوم الطبيعية والفيزيائية">العلوم الطبيعية والفيزيائية</option>
+            <option value="الزراعة والبيئة والعلوم المرتبطة بها">الزراعة والبيئة والعلوم المرتبطة بها</option>
+            <option value="الهندسة والتقنيات ذات الصلة">الهندسة والتقنيات ذات الصلة</option>
+            <option value="العمارة والإنشاء">العمارة والإنشاء</option>
+            <option value="تكنولوجيا المعلومات">تكنولوجيا المعلومات</option>
+            <option value="التربية">التربية</option>
+            <option value="الإدارة والمعاملات التجارية">الإدارة والمعاملات التجارية</option>
+            <option value="المجتمع والثقافة">المجتمع والثقافة</option>
+            <option value="الفنون الإبداعية">الفنون الإبداعية</option>
+            <option value="الحقوق والفلسفة">الحقوق والفلسفة</option>
+            <option value="البرامج المخصصة للطلبة ذوي الإعاقات الخاصة">البرامج المخصصة للطلبة ذوي الإعاقات الخاصة</option>
+          </select>
+        </div>
+
+        <div>
+          <label>مكان الدراسة</label>
+          <select id="place">
+            <option value="any" selected>الكل</option>
+            <option value="oman">داخل عمان</option>
+            <option value="abroad">خارج عمان</option>
+          </select>
+        </div>
+
+        <div>
+          <label>نوع البرنامج</label>
+          <select id="ptype">
+            <option value="any" selected>الكل</option>
+            <option value="برنامج حكومي">برنامج حكومي</option>
+            <option value="بعثة خارجية">بعثة خارجية</option>
+            <option value="بعثة داخلية">بعثة داخلية</option>
+            <option value="منحة خارجية">منحة خارجية</option>
+            <option value="منحة داخلية">منحة داخلية</option>
+            <option value="برنامج استثناء">برنامج استثناء</option>
+          </select>
+        </div>
+
+        <div>
+          <button id="btnSearch" class="btn">ابحث</button>
+          <span id="status" style="font-size:13px;color:gray"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="codebox">
+      <label>البحث بالرمز</label>
+      <input id="code" type="text" placeholder="مثال: MED123">
+      <button id="btnCodeSearch" class="btn">بحث</button>
+    </section>
+  </div>
+
+  <section class="results" id="resultsBox" style="display:none">
+    <div style="font-weight:800">
+      النتائج: <span id="currentField">–</span>
+      <span id="countBadge" style="margin-right:10px" class="pill"></span>
+    </div>
+    <div id="results" class="list"></div>
+  </section>
+
+</main>
+
+<footer>© 2025 جميع الحقوق محفوظة — بوصلتي</footer>
+
+<!-- ملفات JavaScript -->
+<script src="js/guide.js"></script>
+<script src="js/security.js"></script>
+<script src="js/navigation.js"></script>
+</body>
+</html>

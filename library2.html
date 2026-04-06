@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>المكتبة الرقمية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+  
+  <!-- ملفات CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/library2.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <div class="brand-logos right-logo"><img src="logo.png" alt="شعار المدرسة"></div>
+      <nav class="links desktop">
+        <a href="teach.html">الرئيسية</a>
+        <a href="guide.html">الدليل</a>
+        <a href="library2.html" class="current">المكتبة الرقمية</a>
+        <a href="test_result.html">الاختبارات</a>
+        <a href="booking.html">الاستشارة</a>
+        <a href="index.html" class="logout">الخروج</a>
+      </nav>
+      <div class="brand-logos left-logo"><img src="in.png" alt="شعار اليونسكو"></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="mainMenu">
+      <div class="hero">
+        <h1>المكتبة الرقمية</h1>
+        <p>مرحبًا بك في مكتبة بوصلتي الرقمية. هنا تجد مجموعة من الكتب الإلكترونية والكتب الصوتية وكتب التوجيه المهني لتطوير مهاراتك وتحقيق أهدافك المستقبلية.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card" onclick="showSection('ebooks')">
+          <h3>الكتب الإلكترونية</h3>
+          <p>مجموعة من الكتب بصيغة PDF لتنمية مهاراتك الشخصية والمهنية.</p>
+          <a class="btn">استمر</a>
+        </div>
+
+        <div class="card" onclick="showSection('audiobooks')">
+          <h3>الكتب الصوتية</h3>
+          <p>استمع إلى كتب ملهمة أينما كنت لتطوير ذاتك وفهم الحياة بشكل أفضل.</p>
+          <a class="btn">استمر</a>
+        </div>
+
+        <div class="card" onclick="showSection('guidance')">
+          <h3>كتب التوجيه المهني</h3>
+          <p>اكتشف مسارك المهني وتعرّف على المهن المستقبلية المناسبة لك.</p>
+          <a class="btn">استمر</a>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h2>إضافة كتاب جديد للمكتبة</h2>
+        <form id="addBookForm">
+          <div class="form-row">
+            <div>
+              <label for="bookType">نوع الكتاب</label>
+              <select id="bookType" required>
+                <option value="">اختر النوع</option>
+                <option value="ebook">كتاب إلكتروني (PDF)</option>
+                <option value="audio">كتاب صوتي</option>
+                <option value="guidance">كتاب توجيه مهني</option>
+              </select>
+            </div>
+            <div>
+              <label for="bookTitle">عنوان الكتاب</label>
+              <input type="text" id="bookTitle" placeholder="اكتب عنوان الكتاب" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="bookDesc">وصف مختصر</label>
+              <textarea id="bookDesc" placeholder="نبذة بسيطة عن محتوى الكتاب" required></textarea>
+            </div>
+            <div>
+              <label for="bookLink">رابط التحميل / الاستماع</label>
+              <input type="url" id="bookLink" placeholder="https://example.com/book.pdf" required>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <span id="formMsg" class="msg"></span>
+            <button type="button" id="resetBookBtn">مسح</button>
+            <button type="submit" id="addBookBtn">إضافة إلى المكتبة</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="ebooks" class="hidden">
+      <h1>الكتب الإلكترونية</h1>
+      <div class="grid" id="ebooksGrid">
+        <div class="card">
+          <h3>العادات السبع للناس الأكثر فعالية</h3>
+          <p>للمؤلف ستيفن كوفي — من أشهر كتب تطوير الذات والقيادة الشخصية.</p>
+          <a href="1.pdf" target="_blank" class="btn">تحميل</a>
+        </div>
+
+        <div class="card">
+          <h3>فن اتخاذ القرار</h3>
+          <p>كتاب مميز يساعدك على تحليل المواقف المختلفة.</p>
+          <a href="2.pdf" target="_blank" class="btn">تحميل</a>
+        </div>
+
+        <div class="card">
+          <h3>كيف تختار تخصصك الجامعي؟</h3>
+          <p>دليل عملي يساعد الطلبة على فهم ميولهم وقدراتهم.</p>
+          <a href="3.pdf" target="_blank" class="btn">تحميل</a>
+        </div>
+      </div>
+      <a class="back-btn" onclick="goBack()">عودة إلى المكتبة</a>
+    </section>
+
+    <section id="audiobooks" class="hidden">
+      <h1>الكتب الصوتية</h1>
+      <div class="grid" id="audiobooksGrid">
+        <div class="card">
+          <h3>Think and Grow Rich</h3>
+          <p>Napoleon Hill — تطوير الثراء الذهني والتحفيز الشخصي.</p>
+          <a href="https://archive.org/details/thinkandgrowrich_201912" target="_blank" class="btn">استمع / تحميل</a>
+        </div>
+        <div class="card">
+          <h3>العادات السبع للناس الأكثر فعالية</h3>
+          <p>نسخة صوتية عربية من الكتاب الشهير لستيفن كوفي.</p>
+          <a href="https://archive.org/details/7habitsarabic" target="_blank" class="btn">استمع / تحميل</a>
+        </div>
+        <div class="card">
+          <h3>ابدأ بالأهم أولاً</h3>
+          <p>كتاب صوتي حول إدارة الوقت وترتيب الأولويات.</p>
+          <a href="https://archive.org/details/firstthingsfirstaudio" target="_blank" class="btn">استمع / تحميل</a>
+        </div>
+      </div>
+      <a class="back-btn" onclick="goBack()">عودة إلى المكتبة</a>
+    </section>
+
+    <section id="guidance" class="hidden">
+      <h1>كتب التوجيه المهني</h1>
+      <div class="grid" id="guidanceGrid">
+        <div class="card">
+          <h3>Careers of Tomorrow — UNESCO</h3>
+          <p>تقرير اليونسكو حول مستقبل التعليم والعمل في العالم العربي.</p>
+          <a href="1.pdf" target="_blank" class="btn">تحميل</a>
+        </div>
+
+        <div class="card">
+          <h3>دليل المهن المستقبلية في عمان</h3>
+          <p>تقرير وطني شامل يقدّم نظرة عن مستقبل سوق العمل في سلطنة عمان.</p>
+          <a href="2.pdf" target="_blank" class="btn">تحميل</a>
+        </div>
+
+        <div class="card">
+          <h3>مستقبلك المهني بين يديك</h3>
+          <p>كتاب إرشادي يساعدك على التخطيط لمستقبلك المهني.</p>
+          <a href="3.pdf" target="_blank" class="btn">تحميل</a>
+        </div>
+      </div>
+      <a class="back-btn" onclick="goBack()">عودة إلى المكتبة</a>
+    </section>
+
+  </main>
+
+  <footer>© 2025 جميع الحقوق محفوظة — بوصلتي</footer>
+
+  <!-- ملفات JavaScript -->
+  <script src="js/library2.js"></script>
+  <script src="js/security.js"></script>
+  <script src="js/navigation.js"></script>
+</body>
+</html>
